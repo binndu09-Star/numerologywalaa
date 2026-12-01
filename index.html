@@ -24,7 +24,7 @@
 </head>
 <body>
 <header class="topo">
-<a aria-label="Numerologywalaa by Tusharr Bagayatkar, home" class="marca" href="#inicio">
+<a aria-label="Numerologywalaa by Tusharr Bagayatkar, home" class="marca" href="#home">
 <span class="wordmark">
 <span class="wordmark-nome"><span class="wordmark-n">N<svg aria-hidden="true" class="orbita-n" viewBox="0 0 60 40"><ellipse cx="30" cy="20" fill="none" rx="27" ry="11" stroke="currentColor" stroke-width="1" transform="rotate(-18 30 20)"></ellipse><circle cx="55" cy="12" fill="currentColor" r="1.8"></circle></svg></span>umerologywalaa</span>
 <span class="wordmark-por">by Tusharr Bagayatkar</span>
@@ -32,18 +32,18 @@
 </a>
 <nav aria-label="Sections" class="menu">
 <a href="#tusharr">Meet Tusharr</a>
-<a href="#calculadora">Calculator</a>
-<a href="#consultas">Consultations</a>
+<a href="#calculator">Calculator</a>
+<a href="#consultations">Consultations</a>
 <a class="menu-svc" href="services/numerology-report.html">Services</a>
-<a href="#depoimentos">Testimonials</a>
+<a href="#testimonials">Testimonials</a>
 <a href="#blog">Blog</a>
 <a href="#faq">FAQs</a>
-<a class="menu-cta" href="#contato">Contact</a>
+<a class="menu-cta" href="#contact">Contact</a>
 </nav>
 </header>
 <main>
 <!-- OPENING: the film plays with the scroll -->
-<section class="cine" id="inicio" style="--altura: 440vh">
+<section class="cine" id="home" style="--altura: 440vh">
 <div class="cine-palco">
 <canvas aria-hidden="true" class="cine-canvas"></canvas>
 <div class="cine-vinheta"></div>
@@ -63,8 +63,8 @@
 <div class="painel painel--vidro">
 <p class="destaque">Use the calculators to unlock the beauty of your birth date and your name.</p>
 <div class="botoes">
-<a class="botao" href="#calculadora">Find My Number</a>
-<a class="botao" href="#nome">Find My Name Number</a>
+<a class="botao" href="#calculator">Find My Number</a>
+<a class="botao" href="#name-number">Find My Name Number</a>
 <a class="botao botao--contorno" data-whats="geral" href="https://wa.me/971506815566" rel="noopener" target="_blank">Enquire on WhatsApp</a>
 </div>
 </div>
@@ -93,7 +93,7 @@
 </section>
 
 <!-- 02 FREE CALCULATOR: runs in the browser, nothing stored -->
-<section class="secao secao--areia secao--larga" id="calculadora">
+<section class="secao secao--areia secao--larga" id="calculator">
 <img alt="" class="arte arte--fundo" loading="lazy" src="assets/img/calculator.webp"/>
 <div class="painel painel--cabecalho revelar">
 <span class="rotulo">02</span>
@@ -102,7 +102,7 @@
 <form class="calc" id="calc-form" novalidate="">
 <div class="campo">
 <label for="c-data">Date of birth</label>
-<input autocomplete="bday" id="c-data" max="" min="1900-01-01" name="data" required="" type="date"/>
+<input autocomplete="bday" id="c-data" max="" min="1900-01-01" name="date" required="" type="date"/>
 </div>
 <button class="botao" type="submit">Show my numbers</button>
 <p aria-live="polite" class="form-status calc-status" role="status"></p>
@@ -134,13 +134,13 @@
 </div>
 
 <!-- Name number: Chaldean system, runs in the browser, nothing stored -->
-<div class="painel painel--cabecalho revelar nome-calc" id="nome">
+<div class="painel painel--cabecalho revelar nome-calc" id="name-number">
 <h3 class="nome-titulo">Your Name Number</h3>
 <p>Type your name as you use it every day. I use the Chaldean system, where each letter carries a value from 1 to 8. Like the date calculator, this stays on your device.</p>
 <form class="calc" id="nome-form" novalidate="">
 <div class="campo">
 <label for="n-nome">Your name</label>
-<input autocomplete="name" id="n-nome" maxlength="80" name="nome" required="" type="text"/>
+<input autocomplete="name" id="n-nome" maxlength="80" name="name" required="" type="text"/>
 </div>
 <button class="botao" type="submit">Show my name number</button>
 <p aria-live="polite" class="form-status calc-status" role="status"></p>
@@ -161,7 +161,7 @@
 </section>
 
 <!-- 03 CONSULTATIONS -->
-<section class="secao secao--larga" id="consultas">
+<section class="secao secao--larga" id="consultations">
 <img alt="" class="arte arte--fundo" loading="lazy" src="assets/img/consultations.webp"/>
 <div class="painel painel--cabecalho revelar">
 <span class="rotulo">03</span>
@@ -189,7 +189,7 @@
 </section>
 
 <!-- 04 SERVICES: report, crystals, rudraksh, yantra (cards built by source/make_services.py) -->
-<section class="secao secao--areia secao--larga" id="servicos">
+<section class="secao secao--areia secao--larga" id="services">
 <div class="painel painel--cabecalho revelar">
 <span class="rotulo">04</span>
 <h2>Services</h2>
@@ -204,7 +204,7 @@
 </section>
 
 <!-- 05 WHAT TO EXPECT: art on the left, steps on the right -->
-<section class="secao" id="processo">
+<section class="secao" id="process">
 <img alt="" class="arte arte--esquerda" loading="lazy" src="assets/img/expect.webp"/>
 <div class="secao-grade secao-grade--direita">
 <div class="painel revelar">
@@ -220,7 +220,7 @@
 </section>
 
 <!-- 06 TESTIMONIALS: real WhatsApp messages, transcribed as written -->
-<section class="secao secao--areia" id="depoimentos">
+<section class="secao secao--areia" id="testimonials">
 <svg aria-hidden="true" class="orbitas-deco" viewBox="0 0 800 800"><circle cx="400" cy="400" fill="none" r="360" stroke="currentColor" stroke-width="1"></circle><ellipse cx="400" cy="400" fill="none" rx="390" ry="150" stroke="currentColor" stroke-width=".8" transform="rotate(-22 400 400)"></ellipse><circle cx="400" cy="400" fill="none" r="250" stroke="currentColor" stroke-width=".6"></circle><circle cx="742" cy="270" fill="currentColor" r="5"></circle><circle cx="96" cy="560" fill="currentColor" r="3.5"></circle><circle cx="560" cy="160" fill="currentColor" r="2.5"></circle></svg>
 <div class="depo-grade">
 <div class="painel revelar depo-intro">
@@ -261,7 +261,7 @@
 </section>
 
 <!-- 08 FAQs AND CONTACT -->
-<section class="secao secao--contato" id="contato">
+<section class="secao secao--contato" id="contact">
 <img alt="" class="arte arte--fundo arte--suave" loading="lazy" src="assets/img/contact.webp"/>
 <div class="contato-grade">
 <div class="painel revelar" id="faq">
@@ -294,7 +294,7 @@
 <form class="form" novalidate="">
 <div class="campo">
 <label for="f-nome">Name</label>
-<input autocomplete="name" id="f-nome" name="nome" required=""/>
+<input autocomplete="name" id="f-nome" name="name" required=""/>
 </div>
 <div class="campo">
 <label for="f-email">Email</label>
@@ -302,11 +302,11 @@
 </div>
 <div class="campo campo--inteiro">
 <label for="f-tel">WhatsApp number</label>
-<input autocomplete="tel" id="f-tel" inputmode="tel" name="telefone" required="" type="tel"/>
+<input autocomplete="tel" id="f-tel" inputmode="tel" name="whatsapp" required="" type="tel"/>
 </div>
 <div class="campo campo--inteiro">
 <label for="f-msg">What would you like to ask about?</label>
-<textarea id="f-msg" name="mensagem" rows="4"></textarea>
+<textarea id="f-msg" name="message" rows="4"></textarea>
 </div>
 <input aria-hidden="true" autocomplete="off" class="pote" name="_honey" tabindex="-1" type="text"/>
 <button class="botao campo--inteiro" type="submit">Send</button>

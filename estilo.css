@@ -290,7 +290,7 @@ p { margin: 0 0 1em; color: var(--texto-suave); text-wrap: pretty; }
 
 /* Consultation cards */
 .cartao-num { display: block; font-family: var(--fonte-titulo); font-size: 40px; line-height: 1; color: var(--acento); margin-bottom: 18px; }
-#consultas > .botao { justify-self: center; }
+#consultations > .botao { justify-self: center; }
 
 /* FAQs + contact */
 .contato-grade { width: 100%; max-width: var(--largura); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; align-items: start; }

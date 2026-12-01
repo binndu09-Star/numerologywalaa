@@ -1,4 +1,16 @@
 (() => {
+  /* Old Portuguese section links (#calculadora, #depoimentos…) still land on the right section */
+  const ANTIGOS = { inicio: "home", calculadora: "calculator", nome: "name-number", consultas: "consultations", servicos: "services", processo: "process", depoimentos: "testimonials", contato: "contact" };
+  const corrigirHash = () => {
+    const novo = ANTIGOS[location.hash.slice(1)];
+    if (!novo) return;
+    history.replaceState(null, "", "#" + novo);
+    const alvo = document.getElementById(novo);
+    if (alvo) setTimeout(() => alvo.scrollIntoView(), 60);
+  };
+  corrigirHash();
+  addEventListener("hashchange", corrigirHash);
+
   const S = window.SITE || {};
   const reduzir = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const celular = matchMedia("(max-width: 760px)").matches;
