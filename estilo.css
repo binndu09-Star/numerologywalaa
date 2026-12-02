@@ -641,3 +641,14 @@ details p { margin: 10px 0 0; }
   .menu-cta { padding: 8px 12px; }
   .wordmark-nome { font-size: 18px; }
 }
+
+/*  ── Instagram ───────────────────────────────────────────────────────────  */
+#instagram { min-height: auto; padding-block: 0; }
+#blog { padding-bottom: 5vh; }
+#contact { padding-top: 9vh; }
+.painel--ig { width: 100%; max-width: var(--largura); display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: center; justify-content: space-between; }
+.painel--ig h2 { margin: 6px 0 8px; }
+.painel--ig p { margin: 0; }
+.ig-icone { width: 18px; height: 18px; flex: none; }
+@media (max-width: 860px) { #blog { padding-bottom: 4vh; } #contact { padding-top: 7vh; } }
+@media (max-width: 600px) { .painel--ig .botao { width: 100%; } }
