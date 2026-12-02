@@ -195,3 +195,10 @@
     });
   }
 })();
+
+/* Sections menu (☰): close after choosing a section, on outside tap, or Escape */
+document.querySelectorAll(".menu-secoes").forEach((d) => {
+  d.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => d.removeAttribute("open")));
+  document.addEventListener("click", (ev) => { if (!d.contains(ev.target)) d.removeAttribute("open"); });
+  document.addEventListener("keydown", (ev) => { if (ev.key === "Escape") d.removeAttribute("open"); });
+});

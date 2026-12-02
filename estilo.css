@@ -69,7 +69,7 @@ p { margin: 0 0 1em; color: var(--texto-suave); text-wrap: pretty; }
 .menu a { text-decoration: none; opacity: .8; transition: opacity .3s; }
 .menu a:hover { opacity: 1; }
 .menu-cta { border: 1px solid var(--linha); padding: 9px 16px; border-radius: 999px; opacity: 1 !important; }
-@media (max-width: 760px) { .menu a:not(.menu-cta) { display: none; } }
+@media (max-width: 1100px) { .menu > a:not(.menu-cta) { display: none; } }
 
 /*  ── Cinematic Opening ────────────────────────────────────────────  */
 .cine { position: relative; height: var(--altura, 400vh); }
@@ -633,8 +633,7 @@ details p { margin: 10px 0 0; }
 
 /* Phones: keep Services visible in the top menu next to Contact */
 @media (max-width: 760px) {
-  .menu { gap: 12px; }
-  .menu a.menu-svc { display: inline; }
+  .menu { gap: 10px; }
 }
 @media (max-width: 400px) {
   .menu { font-size: 13px; gap: 8px; }
@@ -652,3 +651,18 @@ details p { margin: 10px 0 0; }
 .ig-icone { width: 18px; height: 18px; flex: none; }
 @media (max-width: 860px) { #blog { padding-bottom: 4vh; } #contact { padding-top: 7vh; } }
 @media (max-width: 600px) { .painel--ig .botao { width: 100%; } }
+
+/*  ── Sections menu (☰) on phones ─────────────────────────────────────────  */
+.menu-secoes { display: none; position: relative; }
+.menu-secoes summary { list-style: none; display: inline-flex; align-items: center; gap: 8px; cursor: pointer; padding: 8px 13px; border: 1px solid var(--linha); border-radius: 999px; font-weight: 500; user-select: none; }
+.menu-secoes summary::-webkit-details-marker { display: none; }
+.menu-secoes[open] summary { background: var(--fundo-2); }
+.menu-icone { width: 17px; height: 13px; flex: none; }
+.menu-secoes-painel { position: absolute; z-index: 70; top: calc(100% + 8px); right: 0; min-width: 220px; padding: 8px; display: grid; gap: 2px;
+  background: var(--fundo); border: 1px solid var(--acento); border-radius: 14px; box-shadow: 0 18px 44px rgb(56 39 31 / .22); }
+.menu .menu-secoes-painel a { display: block; padding: 11px 14px; border-radius: 9px; opacity: 1; font-size: 14px; white-space: nowrap; color: var(--texto); }
+.menu .menu-secoes-painel a:hover, .menu .menu-secoes-painel a:focus-visible { background: var(--fundo-2); }
+@media (max-width: 1100px) { .menu-secoes { display: inline-block; } .menu { gap: 10px; } }
+.menu-secoes summary::after, .menu-secoes summary::before { content: none !important; display: none !important; }
+.menu > a { white-space: nowrap; }
+@media (max-width: 420px) { .menu-secoes-texto { display: none; } .menu-secoes summary { padding: 8px 11px; } }
